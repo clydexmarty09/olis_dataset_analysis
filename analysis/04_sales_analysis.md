@@ -1,9 +1,21 @@
 ### Sales Analysis
 
-After formatting the orders and calcualting the total price of all orders by month and year, the number of orders in average increaased aside from 2 outliers: 2016-12 with 1 order, and 2018-09 with 1 order. Additionally, the average order value per month stayed relatively stable, averaging between $115 and $125.
+**Monthly Sales Trends**
 
-Beauty & Health (`beleza_saude`) sold 9,670 items, while Bed, Bath & Table (`cama_mesa_banho`) sold 11,115 items. Despite its lower sales volume, Beauty & Health had a higher average item price (R$130.16 versus R$93.30), resulting in a greater total item sales value of R$1,258,681.34 compared with R$1,036,988.68 for Bed, Bath & Table.
+Monthly order volume and total item sales value generally increased from mid-2017 through 2018, despite occasional fluctuations. December 2016 and September 2018 were notable outliers, with only one recorded order each. These months may represent incomplete periods and should not be interpreted as typical sales performance.
 
-This suggests that **higher average item prices can offset lower sales volume**, highlighting the importance of analyzing both sales value and quantity when evaluating product category performance.
+Monthly average order value remained relatively stable, generally ranging from approximately R$115 to R$125. This suggests that the growth in total item sales value was primarily associated with increasing order volume rather than substantially higher spending per order.
 
-Bed, bath, and table (cama_mesa_banho) had the highest freight per category at $204693.04. This is interesting because it also had the highest amount of items sold. Its high total freight charges may partly reflect its larger sales rather than unusually high shipping costs per item.
+**Product Category Performance**
+
+Beauty & Health (`beleza_saude`) sold 9,670 items, while Bed, Bath & Table (`cama_mesa_banho`) sold 11,115 items.
+
+Despite selling fewer items, Beauty & Health had a higher average item price (R$130.16 versus R$93.30), resulting in a greater total item sales value of R$1,258,681.34 compared with R$1,036,988.68 for Bed, Bath & Table.
+
+This demonstrates how higher average item prices can offset lower sales volume, highlighting the importance of evaluating both sales value and quantity when comparing product categories.
+
+**Freight Analysis**
+
+Bed, Bath & Table (`cama_mesa_banho`) recorded the highest total freight charges at R$204,693.04. The category also had the highest item sales volume, with 11,115 items sold.
+
+Its high total freight charges may partly reflect its larger sales volume rather than unusually high freight charges per item.
