@@ -36,8 +36,14 @@ The goal is to use SQL for data exploration and analysis, followed by Power BI t
 - [Delivery Analysis](analysis/03_delivery_analysis.md)
 - [Sales Analysis](analysis/04_sales_analysis.md)
 
-## Dashboard
+Interactive Dashboard
 
-**Power BI dashboard — In Development**
+Explore the completed Olist E-Commerce dashboards on Tableau Public:
 
-The dashboard will visualize sales trends, product category performance, average order value, and delivery performance.
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/clyde.marty/viz/OlistE-Commerce--SalesDeliveryAnalysis/SalesOverview)
+
+The workbook contains two interactive dashboards:
+
+Sales Overview: Order volume, total item value, average order value, monthly trends, and product-category performance.
+
+Delivery Performance: Late-delivery rates, average delivery time, and geographic comparisons across Brazilian states.
