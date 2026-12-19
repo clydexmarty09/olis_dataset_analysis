@@ -11,7 +11,7 @@ The goal is to use SQL for data exploration and analysis, followed by Power BI t
 - **SQLite:** Data exploration, validation, joins, and analysis
 - **DB Browser for SQLite:** SQL query execution
 - **Excel:** Initial data exploration
-- **Power BI:** Dashboard development (upcoming)
+- **Tableau:** Dashboard development 
 
 ## Key Findings
 
